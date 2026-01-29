@@ -1,0 +1,1 @@
+# automation-power-consumption
